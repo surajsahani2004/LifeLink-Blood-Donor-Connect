@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 570 232" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="0" x2="0" y1="0" y2="1">
+      <stop stop-color="#ffd3d6"/><stop offset="1" stop-color="#ffadb6"/>
+    </linearGradient>
+    <linearGradient id="sea" x2="0" y2="1">
+      <stop stop-color="#ffc1c6"/><stop offset="1" stop-color="#ffe2e3"/>
+    </linearGradient>
+    <linearGradient id="pin" x2="0.8" y2="1">
+      <stop stop-color="#ff5261"/><stop offset=".55" stop-color="#f62143"/><stop offset="1" stop-color="#c50631"/>
+    </linearGradient>
+    <pattern id="windows" width="6" height="7" patternUnits="userSpaceOnUse">
+      <path d="M2 2h2" stroke="#fff1ef" stroke-width="2"/>
+    </pattern>
+    <g id="tower">
+      <path d="M0 0h22v87H0Z" fill="#f99ba6"/><path d="M0 0h6v87H0Z" fill="#f38493"/>
+      <path d="M8 3h12v77H8Z" fill="url(#windows)" opacity=".7"/>
+      <path d="M2 0v-4h16v4M14-4v-8" fill="#f99ba6" stroke="#f99ba6"/>
+    </g>
+    <g id="bridge">
+      <path d="M-84 0 0-82 82 0M-73 0 0-82 72 0M-62 0 0-82 62 0M-51 0 0-82 51 0M-40 0 0-82 40 0M-29 0 0-82 29 0M-18 0 0-82 18 0" stroke="#e76477" stroke-width="1"/>
+      <path d="M-13 18-2-86h4L13 18H8L0-61-8 18Z" fill="#db5269"/>
+    </g>
+    <g id="spire" fill="#e97585">
+      <path d="M0 0h18v68H0zM-1-2h20v4H-1zM2-3q-2-9 7-13 9 4 7 13Z"/>
+      <path d="M9-21v8" stroke="#e97585" stroke-width="1.5"/>
+      <path d="M4 4h10v14H4zM5 25h3v33H5zm6 0h2v33h-2z" fill="#ffb0b6"/>
+    </g>
+  </defs>
+  <circle cx="363" cy="155" r="145" fill="#ffc5cb" opacity=".41"/>
+  <circle cx="363" cy="155" r="118" fill="#fff5ef" opacity=".8"/>
+  <path fill="white" opacity=".75" d="M101 79q5-11 15-9 8-23 31-12 10-2 15 9 17-1 20 12Zm315-34q3-10 14-8 11-19 27-4 14-2 18 12ZM38 131q6-9 14-7 11-13 20-4 16-2 19 11Z"/>
+  <g stroke="#e56e7d" stroke-linecap="round" stroke-width="1.7">
+    <path d="M198 43q7 0 10 6 3-7 11-7m-37 17q5 0 7 4 2-5 7-5m231 20q7-2 10 4 2-6 10-7m-34 16q4 0 6 3 2-4 6-4"/>
+  </g>
+  <path fill="url(#sky)" d="M6 199v-25h18v-26h23v30h17v-13h16v-18h36v-14h22v-12h14v41h18v-27h13v-18h15v-11h10v11h7v-7h7v38h20v-49h9v-7h12v35h21v36h9v-30h13v43h23v-38h22v24h10v-53h18v9h6v-16h18v49h9v-30h18v22h23v-18h20V83h29v23h19V70h20v40h18v89Z"/>
+  <g opacity=".84">
+    <use href="#tower" x="101" y="120"/><use href="#tower" x="125" y="100"/>
+    <use href="#tower" x="200" y="143"/><use href="#tower" x="371" y="125"/>
+    <use href="#tower" x="397" y="148"/><use href="#tower" x="446" y="107"/>
+    <use href="#tower" x="505" y="91"/><use href="#tower" x="530" y="68"/>
+    <use href="#tower" x="554" y="110"/>
+  </g>
+  <path fill="#ffacb7" d="M0 192h73v-20h13v13h14v-12h18v-8h44v18h14v-27h20v16h30v-14h8v22h21v-11h26v7h28v-17h20v2h17v12h24v-21h14v21h13v-13h10v-7h35v18h83v-18h26v14h19v33H0Z"/>
+  <g transform="translate(455 129)">
+    <path d="M0 67V13h104v54H68V53q0-18-16-24-16 6-16 24v14Z" fill="#ed8190"/>
+    <path d="M22 67V0h60v67H68V53q0-18-16-24-16 6-16 24v14Z" fill="#e86b81"/>
+    <path d="M18 12h68v8H18Z" fill="url(#windows)"/>
+    <path stroke="#ffb7bc" stroke-width="3" d="M18 4h68M32 65V48q0-14 20-24 20 10 20 24v17"/>
+    <use href="#spire"/><use href="#spire" x="86"/><use href="#spire" x="18" y="-7"/><use href="#spire" x="68" y="-7"/>
+  </g>
+  <path d="M0 196h570v36H0Z" fill="url(#sea)"/>
+  <path d="M0 198h570m-515 6h73m-46 6h68m5-7h42m151 4h53m-43 10h67m10-6h36m-21-9h77m-371 18h43m12-6h41m219 9h51" stroke="#fff4f1" stroke-width="2" stroke-linecap="round"/>
+  <g transform="translate(0 180)">
+    <use href="#bridge" x="181"/><use href="#bridge" transform="translate(86 0) scale(.68)"/>
+    <path d="M0 0h246q46 0 97 14" stroke="#db5269" stroke-width="4"/>
+    <path d="M28 1v16m30-16v16m61-16v16m24-16v16m76-16v16m27-16v16m30-13v13m28-10v10" stroke="#db5269" stroke-width="4"/>
+  </g>
+  <path d="M245 215c30-30 62 16 106-14 24-17 76 19 102-7" stroke="#d81a3e" stroke-width="1.8" stroke-dasharray="4 6" stroke-linecap="round"/>
+  <ellipse cx="329" cy="179" rx="42" ry="9" fill="#f96673" opacity=".32"/>
+  <ellipse cx="329" cy="178" rx="25" ry="5" fill="#d72040" opacity=".4"/>
+  <path d="M329 175c-9-14-57-57-57-98a57 57 0 1 1 114 0c0 41-48 84-57 98Z" fill="url(#pin)"/>
+  <path d="M281 75q0-34 34-45" stroke="#ff9199" stroke-width="4" stroke-linecap="round"/>
+  <path d="M329 109c-5-5-31-21-31-39 0-17 20-23 31-10 11-13 31-7 31 10 0 18-26 34-31 39Z" fill="white"/>
+  <path d="M295 78h22l6-11 8 22 6-11h23" stroke="#f02a46" stroke-width="3.8" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

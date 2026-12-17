@@ -1,0 +1,159 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /R 4 0 R /B 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 4646 >>
+stream
+0.071 0.157 0.227 rg
+0 706 595 136 re f
+0.925 0.271 0.384 rg
+0 706 7 136 re f
+0.984 0.341 0.443 rg
+56 818 m 54 812 45 805 45 799 c 45 792 50 788 56 788 c 62 788 67 792 67 799 c 67 805 58 812 56 818 c f
+0.769 0.863 0.890 rg
+BT /B 10 Tf 77 798 Td (NAVONMESH    /    HEALTHCARE                                    LIVE DEMO) Tj ET
+1.000 1.000 1.000 rg
+BT /B 37 Tf 41 752 Td (LifeLink) Tj ET
+1.000 1.000 1.000 rg
+BT /R 15 Tf 43 728 Td (Blood Donor Connect) Tj ET
+0.220 0.329 0.400 rg
+410 738 1 63 re f
+1.000 1.000 1.000 rg
+BT /B 37 Tf 433 763 Td (05:00) Tj ET
+0.769 0.863 0.890 rg
+BT /B 10 Tf 437 742 Td (INCLUDING Q&A) Tj ET
+0.945 0.961 0.965 rg
+39 627 517 63 re f
+0.031 0.400 0.341 rg
+BT /B 9 Tf 51 671 Td (BEFORE YOU START) Tj ET
+0.090 0.176 0.239 rg
+BT /R 11 Tf 51 654 Td (Start a fresh local session. Open Find donors. Keep the Donor demo ready.) Tj ET
+0.090 0.176 0.239 rg
+BT /R 11 Tf 51 639 Td (Check the fictional records and keep a backup screenshot handy.) Tj ET
+0.271 0.365 0.420 rg
+BT /B 10 Tf 41 600 Td (TIME) Tj ET
+0.271 0.365 0.420 rg
+BT /B 10 Tf 143 600 Td (WHAT TO SHOW AND SAY) Tj ET
+0.843 0.882 0.898 rg
+39 590.35 517 0.65 re f
+0.710 0.129 0.251 rg
+BT /B 11 Tf 41 572 Td (0:00 - 0:30) Tj ET
+0.090 0.176 0.239 rg
+BT /B 13 Tf 143 572 Td (Set up the request) Tj ET
+0.271 0.365 0.420 rg
+BT /R 11 Tf 143 555 Td ("A coordinator in Dadar needs O+ volunteers. Who has recently) Tj ET
+0.271 0.365 0.420 rg
+BT /R 11 Tf 143 540 Td (said they can respond?") Tj ET
+0.843 0.882 0.898 rg
+39 525.35 517 0.65 re f
+0.710 0.129 0.251 rg
+BT /B 11 Tf 41 507 Td (0:30 - 1:15) Tj ET
+0.090 0.176 0.239 rg
+BT /B 13 Tf 143 507 Td (Run the required search) Tj ET
+0.271 0.365 0.420 rg
+BT /R 11 Tf 143 490 Td (Choose O+, Mumbai, Dadar. Find donors. Point to Mira and Kabir.) Tj ET
+0.271 0.365 0.420 rg
+BT /R 11 Tf 143 475 Td (Read the group, area and check-in age from one profile.) Tj ET
+0.843 0.882 0.898 rg
+39 460.35 517 0.65 re f
+0.710 0.129 0.251 rg
+BT /B 11 Tf 41 442 Td (1:15 - 2:15) Tj ET
+0.090 0.176 0.239 rg
+BT /B 13 Tf 143 442 Td (Prove the results change) Tj ET
+0.271 0.365 0.420 rg
+BT /R 11 Tf 143 425 Td (Pause Mira in Donor demo. Search again. Only Kabir remains.) Tj ET
+0.271 0.365 0.420 rg
+BT /R 11 Tf 143 410 Td (Check Mira in for two hours. Search again. Both profiles return.) Tj ET
+0.843 0.882 0.898 rg
+39 395.35 517 0.65 re f
+0.710 0.129 0.251 rg
+BT /B 11 Tf 41 377 Td (2:15 - 3:00) Tj ET
+0.090 0.176 0.239 rg
+BT /B 13 Tf 143 377 Td (Handle an empty result) Tj ET
+0.271 0.365 0.420 rg
+BT /R 11 Tf 143 360 Td (Choose AB- in Dadar. Show zero matches. Search all Mumbai.) Tj ET
+0.271 0.365 0.420 rg
+BT /R 11 Tf 143 345 Td (Noor appears in Parel. Point to the unchanged AB- filter.) Tj ET
+0.843 0.882 0.898 rg
+39 330.35 517 0.65 re f
+0.710 0.129 0.251 rg
+BT /B 11 Tf 41 312 Td (3:00 - 3:40) Tj ET
+0.090 0.176 0.239 rg
+BT /B 13 Tf 143 312 Td (Explain the query) Tj ET
+0.271 0.365 0.420 rg
+BT /R 11 Tf 143 295 Td (Exact group, selected area, check-in under two hours old.) Tj ET
+0.271 0.365 0.420 rg
+BT /R 11 Tf 143 280 Td (Local results come first, then the newest check-ins.) Tj ET
+0.843 0.882 0.898 rg
+39 265.35 517 0.65 re f
+0.710 0.129 0.251 rg
+BT /B 11 Tf 41 247 Td (3:40 - 4:00) Tj ET
+0.090 0.176 0.239 rg
+BT /B 13 Tf 143 247 Td (State the practical limit) Tj ET
+0.271 0.365 0.420 rg
+BT /R 11 Tf 143 230 Td ("We help coordinators shortlist volunteers. The blood centre still) Tj ET
+0.271 0.365 0.420 rg
+BT /R 11 Tf 143 215 Td (checks donor eligibility and compatibility.") Tj ET
+0.843 0.882 0.898 rg
+39 200.35 517 0.65 re f
+0.988 0.922 0.941 rg
+39 147 517 44 re f
+0.710 0.129 0.251 rg
+BT /B 11 Tf 48 164 Td (4:00 - 5:00) Tj ET
+0.090 0.176 0.239 rg
+BT /B 12 Tf 143 164 Td (Take questions. Leave the last result on screen.) Tj ET
+0.271 0.365 0.420 rg
+BT /B 10 Tf 41 121 Td (QUICK ANSWERS) Tj ET
+0.090 0.176 0.239 rg
+BT /B 10.5 Tf 41 101 Td (Why two hours?) Tj ET
+0.271 0.365 0.420 rg
+BT /R 10.5 Tf 145 101 Td (A demo setting. A pilot should test reply rates and renewal effort.) Tj ET
+0.090 0.176 0.239 rg
+BT /B 10.5 Tf 41 83 Td (Why no AI?) Tj ET
+0.271 0.365 0.420 rg
+BT /R 10.5 Tf 145 83 Td (The rules are explicit. We have no response data to train a model.) Tj ET
+0.090 0.176 0.239 rg
+BT /B 10.5 Tf 41 65 Td (Can I call Noor?) Tj ET
+0.271 0.365 0.420 rg
+BT /R 10.5 Tf 145 65 Td (These profiles are fictional. A real service would need private opt-in.) Tj ET
+0.843 0.882 0.898 rg
+39 43.35 517 0.65 re f
+0.710 0.129 0.251 rg
+BT /B 9 Tf 41 24 Td (REHEARSAL TARGETS) Tj ET
+0.090 0.176 0.239 rg
+BT /B 10 Tf 170 24 Td (O+ in Dadar     2  >  1  >  2) Tj ET
+0.090 0.176 0.239 rg
+BT /B 10 Tf 367 24 Td (AB- in Dadar to Mumbai     0  >  1) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Title (LifeLink - Five-minute demonstration) /Subject (NAVONMESH rehearsal card) >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000249 00000 n 
+0000000319 00000 n 
+0000000394 00000 n 
+0000005091 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R /Info 7 0 R >>
+startxref
+5194
+%%EOF

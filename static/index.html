@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#df163b">
+  <title>LifeLink · Blood Donor Connect</title>
+  <link rel="icon" href="/logo.svg">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/icons.js" defer></script>
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="#dashboard" aria-label="LifeLink dashboard">
+        <img width="35" height="41" src="/logo.svg" alt="">
+        <span>Life<b>Link</b></span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#dashboard" data-nav="dashboard"><i data-i="grid"></i>Dashboard</a>
+        <a href="#donors" data-nav="donors"><i data-i="users"></i>Donors</a>
+        <a href="#requests" data-nav="requests"><i data-i="clipboard"></i>Requests<span id="pending" hidden></span></a>
+        <a href="#analytics" data-nav="analytics"><i data-i="chart"></i>Analytics</a>
+      </nav>
+      <button class="primary" data-action="register" disabled id="register"><i data-i="plus"></i>Register donor</button>
+    </div>
+  </header>
+  <main class="wrap">
+    <div id="failure" role="alert" hidden>
+      <span>Couldn’t load donors. Check your connection to LifeLink.</span>
+      <button data-action="retry">Retry</button>
+    </div>
+    <section id="view-dashboard" hidden>
+      <div class="hero">
+        <h1>Find blood donors</h1>
+        <p>Explore fictional donor profiles across Mumbai.</p>
+        <form id="search">
+          <label class="field">
+            <span class="sr">Blood group</span><i data-i="drop"></i>
+            <select id="group" aria-label="Blood group"></select><i data-i="down"></i>
+          </label>
+          <label class="field">
+            <span class="sr">Locality</span><i data-i="pin"></i>
+            <select id="area" aria-label="Locality"></select><i data-i="down"></i>
+          </label>
+          <button class="primary" type="submit"><i data-i="search"></i>Search donors</button>
+        </form>
+      </div>
+      <div id="stats" class="stats"></div>
+      <div class="section-bar">
+        <div class="heading-group"><h2 id="result-heading">Available donors</h2><span id="total" class="count" aria-live="polite"></span></div>
+        <div class="tools">
+          <label class="sort"><i data-i="locate"></i>
+            <select id="distance" aria-label="Distance from selected locality"></select>
+            <i data-i="down"></i>
+          </label>
+          <label class="sort"><i data-i="sort"></i>
+            <select id="sort" aria-label="Sort donors"><option value="distance">Nearest first</option><option value="recent">Most recent</option></select>
+            <i data-i="down"></i>
+          </label>
+          <div class="switch" aria-label="Result layout" role="group">
+            <button data-action="cards" aria-pressed="true"><i data-i="grid"></i>Cards</button>
+            <button data-action="map" aria-pressed="false"><i data-i="map"></i>Map</button>
+          </div>
+        </div>
+      </div>
+      <div id="results"></div>
+    </section>
+    <section id="view-donors" hidden>
+      <h1>Donor directory</h1>
+      <p class="intro">Manage fictional donor profiles. Each check-in lasts two hours.</p>
+      <div class="directory-tools">
+        <label class="field"><i data-i="search"></i><input id="find" type="search" placeholder="Search donors" aria-label="Find by alias, group or locality"></label>
+        <label class="field"><select id="availability" aria-label="Availability"><option value="all">All statuses</option><option>Available</option><option>Paused</option><option>Expired</option></select><i data-i="down"></i></label>
+      </div>
+      <div id="directory" class="rows"></div>
+    </section>
+    <section id="view-requests" hidden>
+      <div class="section-bar">
+        <h1>Emergency requests</h1>
+        <button class="primary" data-action="new-request"><i data-i="plus"></i>New request</button>
+      </div>
+      <p class="notice"><i data-i="info"></i><span><strong>Simulation only.</strong> No messages are sent. Use these controls to simulate a donor’s response.</span></p>
+      <div id="request-filters" class="tabs"></div>
+      <div id="request-list" class="rows"></div>
+    </section>
+    <section id="view-analytics" hidden>
+      <h1>Donor analytics</h1>
+      <p class="intro">A snapshot of the fictional donor network in Mumbai.</p>
+      <div id="charts"></div>
+    </section>
+    <p id="loading" role="status">Loading LifeLink…</p>
+    <noscript>Enable JavaScript to use the local donor directory.</noscript>
+  </main>
+  <footer class="wrap">
+    <div><i data-i="shield"></i><span>Fictional data · Simulated requests only<br>Only licensed blood centres determine donor eligibility and compatibility.</span></div>
+    <button class="link" data-action="reset">Reset demo</button>
+    <a href="https://eraktkosh.mohfw.gov.in/BLDAHIMS/bloodbank/stockAvailability.cnt" target="_blank" rel="noopener noreferrer">eRaktKosh blood stock <i data-i="external"></i></a>
+  </footer>
+  <dialog id="modal" aria-labelledby="modal-title">
+    <button class="icon-button" data-action="close" aria-label="Close dialog"><i data-i="close"></i></button>
+    <div id="dialog-body"></div>
+  </dialog>
+  <div id="toast" role="status" hidden></div>
+</body>
+</html>
